@@ -6,8 +6,8 @@ permalink: /contact/
 
 How to get a hold of us...
 
-Kinman labs @ UCSF
+Kinman lab @ UCSF
 
 600 16th Street Genentech Hall
 
-Join our lab email <Laurel.Kinman@ucsf.edu>
+Email Laurel at <Laurel.Kinman@ucsf.edu>
