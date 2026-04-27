@@ -24,7 +24,6 @@ Justin grew up in Ottawa, Canada, before moving to UC Santa Cruz to pursue a Bio
 Michelle is an administrative assistant in the Department of Biochemistry and Biophysics, supporting multiple labs including the Kinman Lab. In her spare time, she enjoys spending time with her dog and indulging her love of good food.
 
 ### Nova
-
-<img src="/img/2025_website_nova.jpg" alt="picture of Nova" width="200" height="auto" />
+<img src="/img/2025_website_nova.jpg" alt="picture of Michelle" width="200" height="auto" />
 Nova is also a coastal transplant, born and raised in the central valley of California before finally moving to a location better suited to her thick double coat when Laurel brought her to Boston. Unfortunately for her, she has now returned to California and can most often be spotted lying and panting on the closest piece of furniture. Nova’s particular interests include squirrels, squeaky toys, new friends, and treats. 
 
