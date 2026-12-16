@@ -1,8 +1,8 @@
 - title: people
   url: /people/
   subitems:
-    - title: current
-      url: /people/current/
+    - title: team
+      url: /people/team/
     - title: alumni
       url: /people/alumni/
     - title: join
