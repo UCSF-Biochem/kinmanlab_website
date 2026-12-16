@@ -5,7 +5,6 @@ permalink: /people/
 full-width: true
 ---
 <br>
-<br>
 
 <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; margin-bottom: 3rem; padding-bottom: 3rem; border-bottom: 1px solid #e0e0e0;">
   <div style="flex: 1 1 300px;">
