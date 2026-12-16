@@ -1,7 +1,7 @@
 ---
 layout: page
 title: people
-permalink: /people/
+permalink: /people/current
 full-width: true
 ---
 <br>
