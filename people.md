@@ -12,36 +12,44 @@ left_column: |
 
   Michelle is an administrative assistant in the Department of Biochemistry and Biophysics, supporting multiple labs including the Kinman Lab. In her spare time, she enjoys spending time with her dog and indulging her love of good food.
 
-  Nova is also a coastal transplant, born and raised in the central valley of California before moving to Boston with Laurel (a location better suited to her thick double coat). Unfortunately for her, she has now returned to sunny California. She can most often be spotted lying and panting on the closest piece of furniture. Nova’s particular interests include squirrels, squeaky toys, new friends, and treats. 
+  Nova is also a coastal transplant, born and raised in the central valley of California before moving to Boston with Laurel (a location better suited to her thick double coat). Unfortunately for her, she has now returned to sunny California. She can most often be spotted lying and panting on the closest piece of furniture. Nova’s particular interests include squeaky toys, new friends, and treats. 
   
 ---
 
-**laurel kinman**
-sandler fellow, department of biochemistry & biophysics
-laurel.kinman@ucsf.edu
-[0000-0001-6822-9352](https://orcid.org/my-orcid?orcid=0000-0001-6822-9352)
-<img src="/img/2025_website_laurel.jpg" alt="picture of Laurel" width="200" height="auto" />
+<img src="/img/2025_website_laurel.jpg" alt="picture of Laurel" width="200" height="auto" /> <br>
+<div markdown="1">
+**laurel kinman**\\
+sandler fellow, department of biochemistry & biophysics\\
+laurel.kinman@ucsf.edu\\
+[0000-0001-6822-9352](https://orcid.org/my-orcid?orcid=0000-0001-6822-9352)\\
 
+
+<img src="/img/2025_website_justin.jpg" alt="picture of Justin" width="200" height="auto" /> <br>
+<div markdown="1">
 **justin sim**
 graduate student, biophysics
 justin.sim@ucsf.edu
-<img src="/img/2025_website_justin.jpg" alt="picture of Justin" width="200" height="auto" />
+</div>
 
-
+<img src="/img/2026_website_jess.jpeg" alt="picture of Jess" width="200" height="auto" /> <br>
+<div markdown="1">
 **jess flowers**
 graduate student, biophysics
 jessica.flowers@ucsf.edu
-<img src="/img/2026_website_jess.jpeg" alt="picture of Jess" width="200" height="auto" />
+</div>
 
 
+<img src="/img/2025_website_michelle.jpg" alt="picture of Michelle" width="200" height="auto" /> <br>
+<div markdown="1">
 **michelle kwong**
 administrative assistant, department of biochemistry & biophysics
 michelle.kwong@ucsf.edu
-<img src="/img/2025_website_michelle.jpg" alt="picture of Michelle" width="200" height="auto" />
+</div>
 
-
-**nova**
-moral support, department of canine companions
 <img src="/img/2025_website_nova.JPG" alt="picture of Nova" width="200" height="auto" />
+<div markdown="1">
+**nova**
+moral support, department of squirrel physics
+</div>
 
 
