@@ -4,38 +4,37 @@ title: people
 permalink: /people/
 right_column: |
   <img src="/img/2025_website_laurel.jpg" alt="picture of Laurel" width="200" height="auto" /> <br>
-  <div markdown="1">
-  **laurel kinman**\\
-  sandler fellow, department of biochemistry & biophysics\\
-  laurel.kinman@ucsf.edu\\
-  [0000-0001-6822-9352](https://orcid.org/my-orcid?orcid=0000-0001-6822-9352)\\
+  **laurel kinman** <br>
+  sandler fellow, department of biochemistry & biophysics <br>
+  laurel.kinman@ucsf.edu <br>
+  [0000-0001-6822-9352](https://orcid.org/my-orcid?orcid=0000-0001-6822-9352) <br>
 
+  <br>
+  
   <img src="/img/2025_website_justin.jpg" alt="picture of Justin" width="200" height="auto" /> <br>
-  <div markdown="1">
-  **justin sim**
-  graduate student, biophysics
-  justin.sim@ucsf.edu
-  </div>
+  **justin sim** <br>
+  graduate student, biophysics <br>
+  justin.sim@ucsf.edu <br>
 
+  <br>
+  
   <img src="/img/2026_website_jess.jpeg" alt="picture of Jess" width="200" height="auto" /> <br>
-  <div markdown="1">
-  **jess flowers**
-  graduate student, biophysics
-  jessica.flowers@ucsf.edu
-  </div>
+  **jess flowers** <br>
+  graduate student, biophysics <br>
+  jessica.flowers@ucsf.edu <br>
 
+  <br>
+  
   <img src="/img/2025_website_michelle.jpg" alt="picture of Michelle" width="200" height="auto" /> <br>
-  <div markdown="1">
-  **michelle kwong**
-  administrative assistant, department of biochemistry & biophysics
-  michelle.kwong@ucsf.edu
-  </div>
+  **michelle kwong** <br>
+  administrative assistant, department of biochemistry & biophysics <br>
+  michelle.kwong@ucsf.edu <br>
 
-  <img src="/img/2025_website_nova.JPG" alt="picture of Nova" width="200" height="auto" />
-  <div markdown="1">
-  **nova**
-  moral support, department of squirrel physics
-  </div>
+  <br>
+  
+  <img src="/img/2025_website_nova.JPG" alt="picture of Nova" width="200" height="auto" /> <br>
+  **nova** <br>
+  moral support, department of squirrel physics <br>
   
 ---
 
