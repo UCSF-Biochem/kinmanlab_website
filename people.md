@@ -2,6 +2,7 @@
 layout: page
 title: people
 permalink: /people/
+full-width: true
 ---
 
 <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; margin-bottom: 3rem;">
