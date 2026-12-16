@@ -1,11 +1,18 @@
 ---
 layout: post
 ---
-<div style="display: flex; gap: 20px; flex-wrap: wrap;">
-  <div style="flex: 1; min-width: 300px;">
-    {{ page.left_column | markdownify }}
-  </div>
-  <div style="flex: 1; min-width: 300px;">
+<div style="display: flex; gap: 25px; flex-wrap: wrap;">
+  
+  <div style="flex: 2; min-width: 350px;">
+    
     {{ content }}
   </div>
+  
+  <div style="flex: 1; min-width: 200px;">
+    
+    {{ page.right_column | markdownify }}
+    
+  </div>
+  
 </div>
+
