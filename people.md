@@ -22,7 +22,7 @@ permalink: /people/
     <p>Justin grew up in Ottawa, Canada, before moving to UC Santa Cruz to pursue a Biochemistry and Molecular Biology Degree with a minor in Bioinformatics. Following undergrad, he continued at UCSC as a junior specialist in the Ares lab, working on a novel sample preparation method to capture and barcode non-polyadenylated RNAs for nanopore sequencing. Following this, he joined Interdict Bio, a small-scale startup targeting the human ribosome as a new therapeutic modality. Eager to learn more and develop skills as a structural biologist, he joined the UCSF Biophysics PhD program. In the Kinman lab, he is deploying unbiased structural approaches to understand how environmental stress reshapes translation. Outside of the lab, Justin can be found surfing, climbing, or snowboarding.</p>
   </div>
   <div style="flex: 0 0 220px;">
-    <img src="/img/2025_website_justin.jpg" alt="picture of Justin" width="200" height="auto" /><br>
+    <img src="/img/2025_website_justin.jpg" alt="picture of Justin" width="200" height="auto" style = "border: 2px solid black"/><br>
     <strong style="font-weight: 700;">justin sim</strong><br>
     graduate student, biophysics<br>
     justin.sim@ucsf.edu
@@ -34,7 +34,7 @@ permalink: /people/
     <p>Jess grew up in the San Francisco Bay Area before moving to UC Davis, where she earned a degree in chemical physics. After graduating, she returned to the Bay for a position at UCSF as a junior specialist, developing computational tools to improve the modeling of conformational heterogeneity in macromolecular structures. Two years later, she made the very exciting decision to stay at UCSF for a PhD in biophysics. Now in the Kinman lab, she is following her long-standing interest in quantitative structural biology by developing new experimental and computational methods to facilitate high-accuracy particle sorting in heterogeneous cryo-EM datasets. Outside of the lab, Jess can be found hiking, reading, and pretending not to drink coffee.</p>
   </div>
   <div style="flex: 0 0 220px;">
-    <img src="/img/2026_website_jess.jpeg" alt="picture of Jess" width="200" height="auto" /><br>
+    <img src="/img/2026_website_jess.jpeg" alt="picture of Jess" width="200" height="auto" style = "border: 2px solid black"/><br>
     <strong style="font-weight: 700;">jess flowers</strong><br>
     graduate student, biophysics<br>
     jessica.flowers@ucsf.edu
@@ -46,7 +46,7 @@ permalink: /people/
     <p>Michelle is an administrative assistant in the Department of Biochemistry and Biophysics, supporting multiple labs including the Kinman Lab. In her spare time, she enjoys spending time with her dog and indulging her love of good food.</p>
   </div>
   <div style="flex: 0 0 220px;">
-    <img src="/img/2025_website_michelle.jpg" alt="picture of Michelle" width="200" height="auto" /><br>
+    <img src="/img/2025_website_michelle.jpg" alt="picture of Michelle" width="200" height="auto" style = "border: 2px solid black"/><br>
     <strong style="font-weight: 700;">michelle kwong</strong><br>
     administrative assistant, department of biochemistry & biophysics<br>
     michelle.kwong@ucsf.edu
@@ -58,7 +58,7 @@ permalink: /people/
     <p>Nova is also a coastal transplant, born and raised in the central valley of California before moving to Boston with Laurel (a location better suited to her thick double coat). Unfortunately for her, she has now returned to sunny California. She can most often be spotted lying and panting on the closest piece of furniture. Nova’s particular interests include squeaky toys, new friends, and treats.</p>
   </div>
   <div style="flex: 0 0 220px;">
-    <img src="/img/2025_website_nova.JPG" alt="picture of Nova" width="200" height="auto" /><br>
+    <img src="/img/2025_website_nova.JPG" alt="picture of Nova" width="200" height="auto" style = "border: 2px solid black"/><br>
     <strong style="font-weight: 700;">nova</strong><br>
     moral support, department of squirrel physics
   </div>
