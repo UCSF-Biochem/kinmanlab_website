@@ -10,7 +10,7 @@ permalink: /people/
   </div>
   <div style="flex: 0 0 220px;">
     <img src="/img/2025_website_laurel.jpg" alt="picture of Laurel" width="200" height="auto" /><br>
-    <strong style="font-weight: 700;">laurel kinman</strong><br>
+    <h3>laurel kinman</h3><br>
     sandler fellow, department of biochemistry & biophysics<br>
     laurel.kinman@ucsf.edu<br>
     <a href="https://orcid.org/my-orcid?orcid=0000-0001-6822-9352">0000-0001-6822-9352</a>
