@@ -1,0 +1,16 @@
+yaml
+- title: kinman lab
+  url: /
+- title: people
+  url: /people/
+  subitems:
+    - title: current
+      url: /people/current/
+    - title: alumni
+      url: /people/alumni/
+    - title: join
+      url: /people/join
+- title: publications
+  url: /publications
+- title: research
+  url: /research
