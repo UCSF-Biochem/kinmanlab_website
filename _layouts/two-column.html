@@ -1,1 +1,11 @@
-
+---
+layout: default
+---
+<div style="display: flex; gap: 20px; flex-wrap: wrap;">
+  <div style="flex: 1; min-width: 300px;">
+    {{ page.left_column | markdownify }}
+  </div>
+  <div style="flex: 1; min-width: 300px;">
+    {{ content }}
+  </div>
+</div>
