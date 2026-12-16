@@ -19,7 +19,7 @@ left_column: |
 **laurel kinman**
 sandler fellow, department of biochemistry & biophysics
 laurel.kinman@ucsf.edu
-0000-0001-6822-9352
+[0000-0001-6822-9352](https://orcid.org/my-orcid?orcid=0000-0001-6822-9352)
 <img src="/img/2025_website_laurel.jpg" alt="picture of Laurel" width="200" height="auto" />
 
 **justin sim**
