@@ -2,9 +2,9 @@
   url: /people/
   subitems:
     - title: team
-      url: /people/team/
+      url: /people/team
     - title: alumni
-      url: /people/alumni/
+      url: /people/alumni
     - title: join
       url: /people/join
 - title: publications
