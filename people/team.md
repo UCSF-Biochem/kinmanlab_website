@@ -65,5 +65,3 @@ full-width: true
     moral support, department of squirrel physics
   </div>
 </div>
-
-<img src="/img/2025_website_wholelab.jpg" alt="picture of the whole Kinman lab" width="600" height="auto" style = "border: 2px solid black"/><br>
