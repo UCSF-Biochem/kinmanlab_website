@@ -10,7 +10,7 @@ permalink: /people/
   </div>
   <div style="flex: 0 0 220px;">
     <img src="/img/2025_website_laurel.jpg" alt="picture of Laurel" width="200" height="auto" /><br>
-    <strong>laurel kinman</strong><br>
+    <strong style="font-weight: 700;">laurel kinman</strong><br>
     sandler fellow, department of biochemistry & biophysics<br>
     laurel.kinman@ucsf.edu<br>
     <a href="https://orcid.org/my-orcid?orcid=0000-0001-6822-9352">0000-0001-6822-9352</a>
@@ -23,7 +23,7 @@ permalink: /people/
   </div>
   <div style="flex: 0 0 220px;">
     <img src="/img/2025_website_justin.jpg" alt="picture of Justin" width="200" height="auto" /><br>
-    <strong>justin sim</strong><br>
+    <strong style="font-weight: 700;">justin sim</strong><br>
     graduate student, biophysics<br>
     justin.sim@ucsf.edu
   </div>
@@ -35,7 +35,7 @@ permalink: /people/
   </div>
   <div style="flex: 0 0 220px;">
     <img src="/img/2026_website_jess.jpeg" alt="picture of Jess" width="200" height="auto" /><br>
-    <strong>jess flowers</strong><br>
+    <strong style="font-weight: 700;">jess flowers</strong><br>
     graduate student, biophysics<br>
     jessica.flowers@ucsf.edu
   </div>
@@ -47,7 +47,7 @@ permalink: /people/
   </div>
   <div style="flex: 0 0 220px;">
     <img src="/img/2025_website_michelle.jpg" alt="picture of Michelle" width="200" height="auto" /><br>
-    <strong>michelle kwong</strong><br>
+    <strong style="font-weight: 700;">michelle kwong</strong><br>
     administrative assistant, department of biochemistry & biophysics<br>
     michelle.kwong@ucsf.edu
   </div>
@@ -59,7 +59,7 @@ permalink: /people/
   </div>
   <div style="flex: 0 0 220px;">
     <img src="/img/2025_website_nova.JPG" alt="picture of Nova" width="200" height="auto" /><br>
-    <strong>nova</strong><br>
+    <strong style="font-weight: 700;">nova</strong><br>
     moral support, department of squirrel physics
   </div>
 </div>
