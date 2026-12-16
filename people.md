@@ -1,7 +1,18 @@
 ---
-layout: page
-title: People
+layout: two-column
+title: people
 permalink: /people/
+left_column: |
+  ### Left Side
+  Laurel Kinman
+
+  Justin Sim
+
+  Jess Flowers
+
+  Michelle Kwong
+
+  Nova
 ---
 
 ### Laurel Kinman
