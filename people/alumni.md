@@ -20,5 +20,5 @@ Athalee Aguilar \[2025-2026\]
 none yet!
 
 <strong style="font-weight: 700;">rotation students</strong><br>
-Isaiah Hazelwood \[spring 2025\]
-Devin Hemanns \[winter 2026\]
+Isaiah Hazelwood \[spring 2025\] <br>
+Devin Hemanns \[winter 2026\] <br>
