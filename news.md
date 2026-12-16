@@ -20,7 +20,7 @@ full-width: true
     <p>Jess's pumpkin won 'Scariest pumpkin' at the Genentech Hall pumpkin carving context :scream: </p>
   </div>
   <div style="flex: 0 0 220px;">
-    <img src="/img/2026_website_Halloween.jpg" alt="Justin and Jess with their winning pumpkin" width="200" height="auto" style = "border: 2px solid black"/><br>
+    <img src="/img/2026_website_halloween.jpg" alt="Justin and Jess with their winning pumpkin" width="200" height="auto" style = "border: 2px solid black"/><br>
   </div>
 </div>
 
