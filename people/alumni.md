@@ -7,4 +7,18 @@ full-width: true
 
 <br>
 
-Athalee Aguilar
+<strong postdocs
+none yet! 
+
+<strong graduate students
+none yet!
+
+<strong specialists
+Athalee Aguilar 
+
+<strong undergraduates
+none yet!
+
+<strong rotation students
+Isaiah Hazelwood
+Devin Hemanns 
