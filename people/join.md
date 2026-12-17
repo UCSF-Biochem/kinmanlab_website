@@ -1,7 +1,7 @@
 ---
 layout: page
-title: team
-permalink: /people/team/
+title: join
+permalink: /people/join/
 full-width: true
 ---
 <br>
