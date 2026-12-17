@@ -5,7 +5,7 @@ permalink: /research/
 ---
 
 
-**How do cells compute?**
+<strong style="font-weightHow do cells compute?</strong>
 
 Cells are faced with external environments that are in constant flux. To survive, they must adaptively respond to changes in the environment, often via regulated production or degradation of the cell’s protein machinery. Determining the appropriate proteomic response requires the cell to perform complex calculations: integrating diverse signals, determining whether a threshold has been passed, or storing information over time, among others. There remain a number of open questions about how the cell performs these calculations, and in particular, much remains to be understood about the structural basis for cellular computation. 
 
