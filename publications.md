@@ -8,7 +8,7 @@ full-width: true
 
 <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; margin-bottom: 3rem; padding-bottom: 3rem; border-bottom: 1px solid #e0e0e0;">
   <div style="flex: 1 1 220px;">
-     <strong> [Heterogeneous reconstruction algorithms for cryoEM achieve limited particle classification accuracy on real benchmark datasets](https://www.biorxiv.org/content/10.64898/2026.05.08.722747v1)<strong>
+     <strong style="font-weight: 700;"> [Heterogeneous reconstruction algorithms for cryoEM achieve limited particle classification accuracy on real benchmark datasets](https://www.biorxiv.org/content/10.64898/2026.05.08.722747v1)</strong>
      Laurel F. Kinman, Andrew V. Grassetti, Maria V. Carreira, Joseph H. Davis
   </div>
   <div style="flex: 0 0 300px;">
